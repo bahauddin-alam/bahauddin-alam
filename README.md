@@ -12,13 +12,6 @@
 - Git & GitHub  
 - HTML, CSS  
 ---
-##Current Focus
-
-- Building real projects  
-- Staying consistent
-- Improving problem solving  
-
----
 
 ## Goal
 
