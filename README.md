@@ -1,16 +1,25 @@
-## Hi there 👋
+## Hey, I'm Bahauddin Alam
 
-<!--
-**bahauddin-alam/bahauddin-alam** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- Learning Full Stack Development
+- Currently learning Python  
+- Building projects & improving daily 
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![GitHub Streak](https://streak-stats.demolab.com?user=bahauddin-alam&theme=tokyonight)
+
+## Tech Stack
+- Python
+- Git & GitHub  
+- HTML, CSS  
+---
+##Current Focus
+
+- Building real projects  
+- Staying consistent
+- Improving problem solving  
+
+---
+
+## Goal
+
+> Become a full stack developer and understand computers from silicon to binaries! this is my current thing in my readme
