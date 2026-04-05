@@ -11,8 +11,7 @@
 - Python
 - Git & GitHub  
 - HTML, CSS  
----
 
 ## Goal
 
-> Become a full stack developer and understand computers from silicon to binaries! this is my current thing in my readme
+> Become a full stack developer and understand computers from silicon to binaries!
