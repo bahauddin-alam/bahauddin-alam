@@ -1,4 +1,4 @@
-## Hey, I'm Bahauddin Alam
+# Hey, I'm Bahauddin Alam
 
 - Learning Full Stack Development
 - Currently learning JavaScript 
@@ -13,8 +13,7 @@
 - Tailwind
 - JavaScript
 - Python
-- Git & GitHub  
-- HTML, CSS  
+- Git & GitHub   
 
 ## Goal
 
