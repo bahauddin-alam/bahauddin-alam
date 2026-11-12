@@ -12,6 +12,7 @@
 - CSS
 - Tailwind
 - JavaScript
+- React
 - Python
 - Git & GitHub   
 
